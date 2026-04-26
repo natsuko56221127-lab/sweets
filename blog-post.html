@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="シャトレーゼの看板商品から健康志向ライン、コスパの秘密まで徹底解説。108円のシュークリームが「ケーキ屋さんが泣いてしまうレベル」と話題になる理由を、ファームファクトリーというブランドの根幹から読み解きます。">
+  <title>シャトレーゼの商品が「安くておいしい」を実現できる本当の理由｜看板商品から健康志向ラインまで徹底解説</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== リセット・ベース ===== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', 'ヒラギノ角ゴ ProN', 'Hiragino Kaku Gothic ProN', 'メイリオ', Meiryo, sans-serif;
+      font-size: 1rem;
+      line-height: 1.9;
+      color: #1c1917;
+      background-color: #fffbf7;
+    }
+
+    /* ===== レイアウト ===== */
+    .site-wrapper {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 1.25rem 4rem;
+    }
+
+    /* ===== ヘッダー装飾帯 ===== */
+    .site-header-bar {
+      background: linear-gradient(135deg, #7C2D12 0%, #C2410C 55%, #EA580C 100%);
+      height: 6px;
+      width: 100%;
+    }
+
+    /* ===== H1 ===== */
+    .entry-title {
+      font-size: clamp(1.55rem, 4vw, 2.1rem);
+      font-weight: 700;
+      line-height: 1.45;
+      color: #7C2D12;
+      margin: 2.5rem 0 1.25rem;
+      letter-spacing: 0.02em;
+    }
+
+    /* ===== リード文 ===== */
+    .lead-paragraph {
+      font-size: 1.05rem;
+      line-height: 1.95;
+      color: #292524;
+      border-left: 4px solid #EA580C;
+      padding: 0.85rem 1.25rem;
+      background: #fff7ed;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 2.5rem;
+    }
+
+    /* ===== 目次 ===== */
+    .toc-block {
+      background: #fff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 8px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 3rem;
+    }
+
+    .toc-block__title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #C2410C;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .toc-block__title::before {
+      content: '';
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      background: #EA580C;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .toc-block ol {
+      list-style: none;
+      counter-reset: toc-counter;
+      padding: 0;
+    }
+
+    .toc-block ol li {
+      counter-increment: toc-counter;
+      padding: 0.3rem 0;
+      font-size: 0.93rem;
+    }
+
+    .toc-block ol li::before {
+      content: counter(toc-counter) ". ";
+      color: #EA580C;
+      font-weight: 700;
+      margin-right: 0.3rem;
+    }
+
+    .toc-block ol li a {
+      color: #292524;
+      text-decoration: none;
+      border-bottom: 1px dotted #c2410c88;
+      transition: color 0.2s;
+    }
+
+    .toc-block ol li a:hover {
+      color: #C2410C;
+    }
+
+    /* ===== H2 ===== */
+    .wp-block-heading-h2 {
+      font-size: clamp(1.2rem, 3vw, 1.55rem);
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(90deg, #C2410C 0%, #EA580C 100%);
+      padding: 0.65rem 1.1rem;
+      border-radius: 6px;
+      margin: 3rem 0 1.4rem;
+      letter-spacing: 0.03em;
+    }
+
+    /* ===== H3 ===== */
+    .wp-block-heading-h3 {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      font-weight: 700;
+      color: #7C2D12;
+      border-bottom: 2.5px solid #EA580C;
+      padding-bottom: 0.35rem;
+      margin: 2.2rem 0 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    /* ===== 段落 ===== */
+    .wp-block-paragraph {
+      margin-bottom: 1.4rem;
+      font-size: 1rem;
+      line-height: 1.95;
+      color: #292524;
+    }
+
+    /* ===== リンク ===== */
+    a {
+      color: #C2410C;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #7C2D12;
+    }
+
+    /* ===== 強調テキスト ===== */
+    strong {
+      font-weight: 700;
+      color: #7C2D12;
+    }
+
+    /* ===== ハイライトボックス ===== */
+    .highlight-box {
+      background: #fff7ed;
+      border-left: 4px solid #C2410C;
+      border-radius: 0 8px 8px 0;
+      padding: 1.1rem 1.4rem;
+      margin: 1.5rem 0;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      font-size: 0.97rem;
+      line-height: 1.85;
+      color: #292524;
+    }
+
+    /* ===== 商品カード（3カラム対応） ===== */
+    .product-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin: 1.75rem 0;
+    }
+
+    .product-card {
+      background: #fff;
+      border: 1.5px solid #fed7aa;
+      border-radius: 10px;
+      padding: 1.25rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(194, 65, 12, 0.12);
+    }
+
+    .product-card__name {
+      font-size: 0.97rem;
+      font-weight: 700;
+      color: #7C2D12;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-card__price {
+      display: inline-block;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #EA580C;
+      margin-bottom: 0.7rem;
+    }
+
+    .product-card__desc {
+      font-size: 0.88rem;
+      line-height: 1.75;
+      color: #57534e;
+    }
+
+    /* ===== テーブル ===== */
+    .wp-block-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.92rem;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+
+    .wp-block-table thead th {
+      background: #C2410C;
+      color: #fff;
+      padding: 0.75rem 1rem;
+      text-align: left;
+      font-weight: 700;
+    }
+
+    .wp-block-table tbody td {
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid #fed7aa;
+      line-height: 1.65;
+      color: #292524;
+    }
+
+    .wp-block-table tbody tr:nth-child(even) td {
+      background: #fff7ed;
+    }
+
+    /* ===== リスト ===== */
+    .wp-block-list {
+      padding-left: 1.5rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .wp-block-list li {
+      margin-bottom: 0.6rem;
+      font-size: 1rem;
+      line-height: 1.85;
+      color: #292524;
+    }
+
+    .wp-block-list li::marker {
+      color: #EA580C;
+    }
+
+    /* ===== まとめセクション ===== */
+    .summary-section {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+      border: 1.5px solid #fed7aa;
+      border-radius: 10px;
+      padding: 1.75rem 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .summary-section .wp-block-heading-h2 {
+      margin-top: 0;
+    }
+
+    /* ===== フッター ===== */
+    .entry-footer {
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #fed7aa;
+      font-size: 0.82rem;
+      color: #78716c;
+      line-height: 1.7;
+    }
+
+    /* ===== レスポンシブ ===== */
+    @media (max-width: 600px) {
+      .product-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .wp-block-table {
+        font-size: 0.82rem;
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="site-header-bar"></div>
+
+<div class="site-wrapper">
+
+  <!-- wp:heading {"level":1} -->
+  <h1 class="entry-title">シャトレーゼの商品が「安くておいしい」を実現できる本当の理由｜看板商品から健康志向ラインまで徹底解説</h1>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph {"className":"lead-paragraph"} -->
+  <p class="lead-paragraph">
+    税込108円のシュークリームが「ケーキ屋さんが泣いてしまうレベル」と話題になり、64円のアイスバーが累計5億本を突破する。山梨県に本拠を置く洋菓子チェーン・シャトレーゼが、なぜこれほどの品質と価格を両立できるのかは、単なる"安売り"戦略ではありません。農園から店頭まで一気通貫で管理する「ファームファクトリー（垂直統合型サプライチェーン）」という仕組みと、創業以来70年以上変わらない哲学にその答えがあります。本記事では看板商品の詳細、健康志向ラインの充実、そしてコスパを支える構造まで、シャトレーゼの魅力を多角的に掘り下げます。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:group {"className":"toc-block"} -->
+  <div class="toc-block">
+    <p class="toc-block__title">この記事の目次</p>
+    <ol>
+      <li><a href="#bestsellers">外せない看板商品：コスパで語り継がれる3つのスイーツ</a></li>
+      <li><a href="#farm-factory">素材へのこだわり：ファームファクトリーという独自モデル</a></li>
+      <li><a href="#low-carb">健康志向ラインが充実：糖質カットシリーズの全貌</a></li>
+      <li><a href="#brand-philosophy">「おいしくて安い」を支える3つの構造的強み</a></li>
+      <li><a href="#summary">まとめ：シャトレーゼをもっと楽しむために</a></li>
+    </ol>
+  </div>
+  <!-- /wp:group -->
+
+
+  <!-- =============================================
+       H2①：看板商品
+  ============================================== -->
+
+  <!-- wp:heading {"level":2} -->
+  <h2 id="bestsellers" class="wp-block-heading-h2">外せない看板商品：コスパで語り継がれる3つのスイーツ</h2>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    シャトレーゼは常時約400種類の商品を展開し、年間200種類以上の新商品を投入し続けています。その中でも、長年にわたってファンに支持されてきた3つの商品を軸に、ブランドの「本気」を確認してみましょう。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">ダブルシュークリーム 北海道純生クリーム：108円の衝撃</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    シャトレーゼを象徴する商品といえば、まず挙がるのが<a href="https://www.chateraise.co.jp/ec/g/g2265518/" target="_blank" rel="noopener">ダブルシュークリーム 北海道純生クリーム（税込108円）</a>です。2026年1月にリニューアルを経て、さらに完成度が高まりました。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    内側には2種類のクリームが充填されています。カスタードクリームは卵の風味が濃厚でまろやかな仕上がり。ホイップクリームには北海道産の純生クリームを使用しており、コクとミルキーさが際立ちます。この組み合わせに、バニラの芳醇な香りが重なる構成は、コンビニスイーツとは明らかに一線を画しています。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <div class="highlight-box">
+    <!-- wp:paragraph -->
+    <p>BuzzFeed Japanの記事では「ケーキ屋さんが泣いちゃうレベル」と表現され、大きな反響を呼びました。108円という価格帯で北海道産純生クリームを使用できる背景には、後述するファームファクトリーによる中間コストの圧縮があります。</p>
+    <!-- /wp:paragraph -->
+  </div>
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">チョコバッキー：64円で5億本を突破した唯一無二の食感</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    2018年3月の誕生から、<a href="https://www.chateraise.co.jp/campaign/chocobucky/" target="_blank" rel="noopener">チョコバッキー</a>はシリーズ累計5億本（2024年時点）という驚異的な記録を打ち立てました。定番のバニラ1本が税込64円という価格設定は、コンビニアイスの150〜200円という相場を考えると、市場への大きな挑戦といえます。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    このアイスの核心は「バキバキ食感」です。外側にはフィヤンティーヌ（薄焼きウエハース砕き）入りのコーティングチョコ、内側には折り重なるように詰まったバキバキチョコが配置されており、食べるたびにパリッ・ザクッ・ゴリッ・ゴロッと異なる食感が楽しめます。バニラ・チョコという定番に加え、完熟バナナ、チーズ、ティラミス、アフォガードなどの期間限定フレーバーが継続的に投入されており、話題が尽きません。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">スペシャル苺ショート（スペいち）：410円で北海道生クリームの贅沢</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    シャトレーゼ広報が「一番のおすすめ」と公言する<a href="https://www.chateraise.co.jp/ec/g/g2264420/" target="_blank" rel="noopener">スペシャル苺ショートケーキ（税込410円）</a>、通称「スペいち」は、ブランドの品質哲学が凝縮された一品です。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    スポンジには契約農家から届く新鮮な卵を使用し、ふわふわの食感を実現。ホイップクリームには北海道産生クリームを採用し、ミルクの香り豊かな仕上がりです。そして苺は、全国の契約苺農家および自社農場「シャトレーゼファーム」との連携により、通年で国産苺を安定確保しています。400円台でこの素材水準を実現できることは、郊外直売モデルによるコスト構造の賜物といえるでしょう。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <div class="product-cards">
+    <!-- wp:group {"className":"product-card"} -->
+    <div class="product-card">
+      <p class="product-card__name">ダブルシュークリーム 北海道純生クリーム</p>
+      <span class="product-card__price">税込108円</span>
+      <p class="product-card__desc">北海道産純生クリームのホイップ＋濃厚カスタードのダブル充填。2026年1月リニューアル。</p>
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"className":"product-card"} -->
+    <div class="product-card">
+      <p class="product-card__name">チョコバッキー（バニラ）</p>
+      <span class="product-card__price">税込64円〜</span>
+      <p class="product-card__desc">シリーズ累計5億本突破。フィヤンティーヌ入りコーティング＋バキバキ食感が唯一無二。</p>
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"className":"product-card"} -->
+    <div class="product-card">
+      <p class="product-card__name">スペシャル苺ショート</p>
+      <span class="product-card__price">税込410円</span>
+      <p class="product-card__desc">北海道産生クリーム×国産いちご×新鮮卵スポンジ。広報が「最も推す」看板ケーキ。</p>
+    </div>
+    <!-- /wp:group -->
+  </div>
+
+
+  <!-- =============================================
+       H2②：ファームファクトリー
+  ============================================== -->
+
+  <!-- wp:heading {"level":2} -->
+  <h2 id="farm-factory" class="wp-block-heading-h2">素材へのこだわり：ファームファクトリーという独自モデル</h2>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    シャトレーゼが低価格と高品質を両立できる核心的な仕組みが、「ファームファクトリー」と呼ばれる垂直統合型のサプライチェーンです。農園（ファーム）と工場（ファクトリー）をシームレスに結び、契約農家・牧場からの直接調達→自社工場での製造→直売店舗への直送というサイクルを、中間業者を一切介さずに完結させています。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">産地直送で守られる鮮度と風味</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    素材の鮮度管理は徹底されており、使用する卵は生まれてから2日以内のものに限定しています。この鮮度があるからこそ、余計な添加物を使わずとも風味豊かな生地やクリームが実現します。牛乳は八ヶ岳山麓の契約牧場から毎日直送され、65℃・30分という低温殺菌（LTLT殺菌法）によってミルク本来の甘みを保ちます。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <table class="wp-block-table">
+    <thead>
+      <tr>
+        <th>素材</th>
+        <th>産地・こだわりポイント</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>卵</td>
+        <td>生まれてから2日以内のものを使用。鮮度が高いため余分な添加物が不要</td>
+      </tr>
+      <tr>
+        <td>牛乳</td>
+        <td>八ヶ岳山麓の契約牧場から毎日直送。65℃・30分の低温殺菌でミルクの甘みを保持</td>
+      </tr>
+      <tr>
+        <td>いちご</td>
+        <td>全国の契約苺農家と連携。自社農場「シャトレーゼファーム」でも栽培（2022年設立）</td>
+      </tr>
+      <tr>
+        <td>小豆</td>
+        <td>北海道産契約農家の小豆。洗浄から炊き上げまで山梨・白州の名水を使用</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">13工場体制とISO認証による品質管理</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    国内13工場（山梨3拠点、北海道、福岡、兵庫、岩手、茨城、静岡、岡山、山形、鹿児島）はすべてISO9001（品質マネジメント）およびISO22000（食品安全マネジメント）の認証を取得しており、全商品に対して一貫した品質管理基準が適用されています。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    なお、シャトレーゼはかつて「無添加」「保存料不使用」を前面に打ち出してきましたが、2022年に消費者庁が策定した「食品添加物の不使用表示に関するガイドライン」への対応として、2024年4月以降はこうした差別化表現を商品パッケージや公式媒体から取り止めています。ただし<strong>製造方法そのものは変更していません</strong>。鮮度重視の素材調達と短いサプライチェーンによって不要な添加物を低減するという実態は、引き続き同社の強みであり続けています。
+  </p>
+  <!-- /wp:paragraph -->
+
+
+  <!-- =============================================
+       H2③：糖質カットシリーズ
+  ============================================== -->
+
+  <!-- wp:heading {"level":2} -->
+  <h2 id="low-carb" class="wp-block-heading-h2">健康志向ラインが充実：糖質カットシリーズの全貌</h2>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    「甘いものが好きだけれど糖質が気になる」という方に向けて、シャトレーゼは本格的なスイーツでも糖質を大幅に抑えたラインナップを展開しています。コンビニやスーパーの「糖質オフ」商品が飲料や菓子パン中心であるのに対し、ケーキ・和菓子・アイス・ピザを横断する多彩な選択肢は、業界内でも希少な存在です。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">驚きの糖質カット率：主要商品一覧</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    <a href="https://www.chateraise.co.jp/ec/c/cfrz-lcrb/" target="_blank" rel="noopener">シャトレーゼ公式の糖質カット商品ページ</a>では、現在も多数のラインナップが確認できます。代表的な商品とその糖質カット率を以下にまとめました。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <table class="wp-block-table">
+    <thead>
+      <tr>
+        <th>商品名</th>
+        <th>糖質カット率</th>
+        <th>価格（税込）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>ショートケーキ</td>
+        <td><strong>84%カット</strong></td>
+        <td>—</td>
+      </tr>
+      <tr>
+        <td>ティラミス</td>
+        <td><strong>80%カット</strong></td>
+        <td>—</td>
+      </tr>
+      <tr>
+        <td>どら焼き</td>
+        <td><strong>87〜90%カット</strong>（糖質5g/個）</td>
+        <td>176円</td>
+      </tr>
+      <tr>
+        <td>プリン キャラメルナッツクリーム</td>
+        <td><strong>88%カット</strong></td>
+        <td>—</td>
+      </tr>
+      <tr>
+        <td>アイス（バニラ・チョコ）</td>
+        <td><strong>70%カット</strong>（糖質5.0g/個）</td>
+        <td>154円</td>
+      </tr>
+      <tr>
+        <td>テーブルパン</td>
+        <td><strong>81〜85%カット</strong></td>
+        <td>660円</td>
+      </tr>
+      <tr>
+        <td>ピザ マルゲリータ</td>
+        <td><strong>86%カット</strong></td>
+        <td>363円</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">おいしさを損なわない製造技術</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    これだけの糖質カット率を実現しながら、なぜおいしさを維持できるのでしょうか。鍵となるのは代替素材の選定です。小麦粉の代わりに大豆粉や食物繊維を使用し、砂糖の代わりには以下の甘味料を組み合わせています。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:list -->
+  <ul class="wp-block-list">
+    <li><strong>マルチトール</strong>：麦芽糖由来の糖アルコール（糖アルコールとは砂糖などの糖類を水素添加して得られる甘味料の総称）。カロリーは砂糖の約1/2で、血糖値の上昇が緩やか</li>
+    <li><strong>エリスリトール</strong>：果実や発酵食品に由来する天然甘味料。カロリーはほぼゼロで、血糖値をほとんど上昇させない</li>
+  </ul>
+  <!-- /wp:list -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    これらの技術は通常商品の開発ノウハウを転用したものであり、糖質カットシリーズも通常ラインと同等かそれ以下の価格帯に抑えられています。冷凍品は6〜8時間の自然解凍で食べられるため、まとめ買いして少しずつ楽しむスタイルにも対応しています。通販では「糖質カットアソートセット（送料込み）」も展開しており、ギフト需要にも応えています。
+  </p>
+  <!-- /wp:paragraph -->
+
+
+  <!-- =============================================
+       H2④：コスパの秘密
+  ============================================== -->
+
+  <!-- wp:heading {"level":2} -->
+  <h2 id="brand-philosophy" class="wp-block-heading-h2">「おいしくて安い」を支える3つの構造的強み</h2>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    創業者・齊藤寛会長が1954年の創業期に「利益を削ってでも上白糖と北海道産小豆を使う」という決断を下して以来、シャトレーゼには「安いのにおいしい」ではなく「<strong>おいしくて安い</strong>」という哲学が根付いています。おいしさを先行させ、その結果として競争力ある価格が生まれるという考え方です。この哲学を支える構造的な強みは3つあります。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">郊外ロードサイド戦略による固定費の圧縮</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    シャトレーゼは繁華街や駅前への出店を避け、郊外のロードサイドを中心に展開しています。家賃・固定費を大幅に抑えながら、広い店舗と駐車場で400種類以上の商品を陳列することで、ファミリー層の購買単価を引き上げる構造です。1店舗あたりの売上は5年間で約1億円から約2億円へと倍増しており、この戦略の有効性が数字に表れています。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    2025年1月には国内1,000店舗を達成（神奈川県横浜市緑区に1,000号店をオープン）。2024年時点では海外9か国・地域に約190店舗を展開しており、シンガポールでは進出8年で同国最大手の菓子チェーンに成長しています（<a href="https://diamond-rm.net/management/businessplan/471572/" target="_blank" rel="noopener">ダイヤモンド・チェーンストアオンライン</a>）。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">中間業者ゼロの垂直統合モデル</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    前述のファームファクトリーは、コスト面でも極めて大きな役割を果たしています。契約農家から原材料を直接調達し、自社13工場で製造し、直営・加盟店に直送する一連のプロセスに、問屋や卸売業者が入る余地はありません。このゼロマージン構造が、高品質素材を使いながら低価格を維持する直接的な理由です。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:heading {"level":3} -->
+  <h3 class="wp-block-heading-h3">広告宣伝費ゼロのオーガニック戦略</h3>
+  <!-- /wp:heading -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    シャトレーゼは創業以来、テレビCMなどの大規模な広告宣伝を行わない方針を堅持しています。その分のコストを商品品質と価格に還元するという考え方です。認知拡大はSNSのオーガニック運用と口コミに委ねており、2017年4月にはTwitter（現X）のトレンドワード1位を獲得。わずか1日で約13万件のツイートが集まり、このバズを契機に公式SNSアカウントの運用を本格化させました。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <!-- wp:paragraph -->
+  <p class="wp-block-paragraph">
+    公式アカウントはユーザー投稿（UGC、User Generated Content）を積極的に引用リツイートし、ユーザーの参加意欲を引き出す運用を続けています。その結果、画像付きのUGCは約11倍に増加。広報室長は「テレビ露出という大きな岩を投じると、SNSの波紋が一斉に湧き上がる」と表現しており、少ないリソースで最大限の波及効果を生む仕組みを構築しています（<a href="https://www.hottolink.co.jp/service/twitter/case/chatraise/" target="_blank" rel="noopener">ホットリンク ケーススタディ</a>）。
+  </p>
+  <!-- /wp:paragraph -->
+
+  <div class="highlight-box">
+    <!-- wp:paragraph -->
+    <p>業績面でも、コロナ禍の2022年には売上高が2019年比184%に達しました。洋菓子チェーン業界全体が苦境に立たされた時期に逆成長を遂げた背景には、郊外立地・垂直統合・広告費ゼロという3つの強みが複合的に機能したことがあります。2020年3月期に618億円だった売上高は2025年3月期には単体1,414億円へと拡大しています（<a href="https://exp-d.com/interview/11845/" target="_blank" rel="noopener">XD インタビュー</a>）。</p>
+    <!-- /wp:paragraph -->
+  </div>
+
+
+  <!-- =============================================
+       H2⑤：まとめ
+  ============================================== -->
+
+  <div class="summary-section">
+
+    <!-- wp:heading {"level":2} -->
+    <h2 id="summary" class="wp-block-heading-h2">まとめ：シャトレーゼをもっと楽しむために</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:paragraph -->
+    <p class="wp-block-paragraph">
+      シャトレーゼの商品が長年にわたって支持される理由は、単純な低価格戦略ではありません。ファームファクトリーによる素材の品質担保、郊外立地による固定費の圧縮、広告費ゼロと口コミの好循環、そして「おいしさが先にある」という創業哲学の一貫性。これらが重なり合ってはじめて、108円のシュークリームに北海道産純生クリームが使われ、64円のアイスが5億本売れるという現象が生まれています。
+    </p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:list -->
+    <ul class="wp-block-list">
+      <li>看板商品は<strong>ダブルシュークリーム（108円）・チョコバッキー（64円〜）・スペいち（410円）</strong>の3本柱</li>
+      <li>素材の鮮度と品質はファームファクトリーという垂直統合モデルが支えている</li>
+      <li>糖質カットシリーズはケーキ・アイス・パン・ピザを横断する充実のラインナップ</li>
+      <li>コスパの秘密は「郊外立地×中間業者ゼロ×広告費ゼロ」の3重構造にある</li>
+      <li>国内1,000店舗超・海外9か国展開と、さらなる成長を続けている</li>
+    </ul>
+    <!-- /wp:list -->
+
+    <!-- wp:paragraph -->
+    <p class="wp-block-paragraph">
+      近くに店舗がある方は、まず108円のダブルシュークリームから試してみてください。その一口で、なぜ「ケーキ屋さんが泣いてしまうレベル」と称されるのかが理解できるはずです。近隣に店舗がない場合も、<a href="https://www.chateraise.co.jp/" target="_blank" rel="noopener">シャトレーゼ公式オンラインショップ</a>では全国配送に対応しています。糖質カットシリーズのアソートセットは、健康に気を遣う方へのギフトとしても喜ばれています。
+    </p>
+    <!-- /wp:paragraph -->
+
+  </div>
+
+  <!-- wp:separator -->
+  <footer class="entry-footer">
+    <p>掲載情報は2026年4月26日時点の公開情報に基づきます。商品価格・ラインナップは変更される場合がありますので、最新情報は<a href="https://www.chateraise.co.jp/" target="_blank" rel="noopener">シャトレーゼ公式サイト</a>にてご確認ください。</p>
+  </footer>
+  <!-- /wp:separator -->
+
+</div><!-- /.site-wrapper -->
+
+</body>
+</html>
